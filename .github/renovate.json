@@ -3,20 +3,20 @@
   "packageRules": [
     {
       "enabled": false,
-      "matchPackagePatterns": [
-        ".*"
+      "matchPackageNames": [
+        "/.*/"
       ]
     },
     {
       "automerge": true,
-      "commitMessage": "Update Mapped Ontologies DTDL package",
+      "commitMessageTopic": "Mapped Ontologies DTDL package",
       "enabled": true,
       "labels": [
         "renovate",
         "auto"
       ],
-      "matchPackagePatterns": [
-        "Mapped\\.Ontologies\\.Core\\.Dtdl"
+      "matchPackageNames": [
+        "/Mapped\\.Ontologies\\.Core\\.Dtdl/"
       ],
       "prBodyColumns": [
         "Package",
@@ -25,14 +25,14 @@
     },
     {
       "automerge": true,
-      "commitMessage": "Update WillowInc Ontology DTDLv3 package",
+      "commitMessageTopic": "WillowInc Ontology DTDLv3 package",
       "enabled": true,
       "labels": [
         "renovate",
         "auto"
       ],
-      "matchPackagePatterns": [
-        "WillowInc\\.Ontology\\.DTDLv3"
+      "matchPackageNames": [
+        "/WillowInc\\.Ontology\\.DTDLv3/"
       ],
       "prBodyColumns": [
         "Package",
