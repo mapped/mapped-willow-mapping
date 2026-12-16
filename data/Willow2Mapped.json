@@ -3913,7 +3913,7 @@
       "OutputDtmi": "dtmi:mapped:core:Smoke_Detector;1"
     },
     {
-      "InputDtmi": "dtmi:com:willowinc:SnorkelExhaustFumeHood;1",
+      "InputDtmi": "dtmi:com:willowinc:SnorkelExhaust;1",
       "OutputDtmi": "dtmi:mapped:core:Fume_Hood;1"
     },
     {
