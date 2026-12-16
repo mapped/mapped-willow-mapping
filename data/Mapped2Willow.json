@@ -2579,6 +2579,10 @@
       "OutputDtmi": "dtmi:com:willowinc:Room;1"
     },
     {
+      "InputDtmi": "dtmi:mapped:core:Heartbeat;1",
+      "OutputDtmi": "dtmi:com:willowinc:Heartbeat;1"
+    },
+    {
       "InputDtmi": "dtmi:mapped:core:Heat_Exchanger;1",
       "OutputDtmi": "dtmi:com:willowinc:HeatExchanger;1"
     },

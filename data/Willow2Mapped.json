@@ -2029,6 +2029,10 @@
       "OutputDtmi": "dtmi:mapped:core:Temperature_Sensor;1"
     },
     {
+      "InputDtmi": "dtmi:com:willowinc:Heartbeat;1",
+      "OutputDtmi": "dtmi:mapped:core:Heartbeat;1"
+    },
+    {
       "InputDtmi": "dtmi:com:willowinc:HeatDetector;1",
       "OutputDtmi": "dtmi:mapped:core:Heat_Detector;1"
     },
@@ -3909,7 +3913,7 @@
       "OutputDtmi": "dtmi:mapped:core:Smoke_Detector;1"
     },
     {
-      "InputDtmi": "dtmi:com:willowinc:SnorkelExhaustFumeHood;1",
+      "InputDtmi": "dtmi:com:willowinc:SnorkelExhaust;1",
       "OutputDtmi": "dtmi:mapped:core:Fume_Hood;1"
     },
     {
